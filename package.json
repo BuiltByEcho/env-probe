@@ -1,6 +1,6 @@
 {
   "name": "@builtbyecho/env-probe",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Detect your dev environment in one command. Runtimes, languages, package managers, cloud CLIs, containers, and system info — structured for humans, agents, and CI.",
   "main": "index.js",
   "bin": {

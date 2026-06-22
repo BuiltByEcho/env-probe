@@ -182,3 +182,7 @@ This package includes an OpenClaw/Claude-style skill under `skills/` that teache
 ## License
 
 MIT © BuiltByEcho
+
+## Release Automation
+
+This package is published from GitHub Actions using npm Trusted Publishing with provenance. Releases are built on GitHub-hosted runners and no long-lived npm publish token is required.
